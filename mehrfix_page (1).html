@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>مهرفیکس — تعمیرات موبایل</title>
+<style>
+  :root{--bg:#0f1724;--card:#0b1220;--accent:#0ea5a4;--muted:#9aa4b2}
+  *{box-sizing:border-box;font-family: 'Vazirmatn', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+  body{margin:0;background:linear-gradient(180deg,#071428 0%, #071827 100%);color:#e6eef6;padding:28px;display:flex;align-items:center;justify-content:center;min-height:100vh}
+  .card{width:100%;max-width:520px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:16px;padding:24px;box-shadow:0 8px 30px rgba(2,6,23,0.7);border:1px solid rgba(255,255,255,0.03)}
+  .logo{display:flex;gap:16px;align-items:center}
+  .mark{width:88px;height:88px;background:linear-gradient(135deg,var(--accent),#06b6d4);border-radius:18px;display:grid;place-items:center;box-shadow:0 6px 18px rgba(14,165,164,0.18)}
+  .mark svg{width:56px;height:56px;filter:drop-shadow(0 4px 12px rgba(2,6,23,0.6))}
+  h1{margin:0;font-size:20px;letter-spacing:0.3px}
+  p.subtitle{margin:6px 0 0;color:var(--muted);font-size:13px}
+  hr{border:none;height:1px;background:linear-gradient(90deg,transparent,#14232b,transparent);margin:16px 0;border-radius:2px}
+  .section{margin-top:10px}
+  .sect-title{font-weight:700;color:#dff3f2;margin-bottom:8px}
+  ul{margin:0 0 8px 0;padding:0 0 0 18px;color:#cfe9ea}
+  li{margin:6px 0;line-height:1.5}
+  .note{font-size:12px;color:var(--muted);margin-top:8px}
+  .footer{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:16px}
+  .qr{background:#071827;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.03)}
+  @media (max-width:420px){.card{padding:18px}.logo{gap:12px}.mark{width:72px;height:72px}}
+</style>
+</head>
+<body>
+  <main class="card" role="main">
+    <div class="logo">
+      <div class="mark" aria-hidden="true">
+        <!-- simple phone + wrench icon svg -->
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="none">
+          <rect x="14" y="6" width="36" height="52" rx="6" fill="white" opacity="0.16"/>
+          <rect x="20" y="10" width="24" height="36" rx="4" fill="white" opacity="0.08"/>
+          <path d="M42 36c4 4 8 4 10 2s2-6-2-10" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+          <path d="M38 30l8-8" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+        </svg>
+      </div>
+      <div style="flex:1">
+        <h1>مهرفیکس — تعمیرات سخت‌افزار و نرم‌افزار موبایل</h1>
+        <p class="subtitle">تخصص در انواع گوشی‌ها — تعویض قطعات، تعمیر برد و خدمات نرم‌افزاری</p>
+      </div>
+    </div>
+    <hr/>
+    <div class="section">
+      <div class="sect-title">---سخت افزار---</div>
+      <ul>
+        <li>تعویض ال سی دی — باتری — فریم — سوکت شارژ</li>
+        <li>تعمیر CPU — ای سی شارژ — گلس، تاچ و ...</li>
+      </ul>
+    </div>
+    <div class="section">
+      <div class="sect-title">---نرم افزار---</div>
+      <ul>
+        <li>اپل آیدی — حذف آیکلود — حذف رمز — حذف FRP</li>
+        <li>تغییر رام — تغییر منطقه گوشی — بازیابی پیج</li>
+        <li>حل مشکل تمامی تنظیمات گوشی و ...</li>
+      </ul>
+    </div>
+    <div class="note">برای اطلاعات بیشتر یا هماهنگی: مهرفیکس — خدمات سریع و تضمینی</div>
+    <div class="footer">
+      <div class="qr" id="qr-placeholder" aria-hidden="true">
+        <!-- QR image will point to this page's data URL when scanned -->
+        <img src="" id="qrimg" alt="QR code" style="display:block;max-width:120px;height:auto">
+      </div>
+      <div style="flex:1;text-align:left;font-size:12px;color:var(--muted)">
+        <div style="font-weight:600;color:#dff3f2">اسکن کنید و صفحه را باز کنید</div>
+        <div style="margin-top:6px">می‌توانید این صفحه را ذخیره یا روی سایت خود بارگذاری کنید.</div>
+      </div>
+    </div>
+  </main>
+
+<script>
+// Replace QR img src with a data attribute if available (for scanners that support data URLs)
+(function(){
+  // placeholder — QR will be inserted by the generated QR image if you host the HTML and update the src here.
+  // If your QR reader doesn't open data URLs, upload the HTML to any web host and generate a QR to that URL.
+})();
+</script>
+</body>
+</html>
